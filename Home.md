@@ -27,6 +27,7 @@ Chua’s circuit is commonly studied circuit. Its popularity comes from the fact
 -	Eigenvalues and Eigenfunctions
 -	Adaptive step size
 -	Smoothening Noisy Data
+-	Matrices
 
 
 ##Evaluation 
