@@ -4,7 +4,7 @@ Group Members: Cory Nezin, Brenda So
 
 Advisor: Professor Alan Wolf, Professor Anita Raja
 
-Current Status: Finished writing ODE for Chua's circuits in python
+Current Status: Finished whole project
 
 ## Introduction
  
